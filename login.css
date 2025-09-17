@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Nunito Sans";
+}
+
+body{
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+
+
+
+.loginSite{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border: 1px solid black;
+    height: 400px;
+    margin-left: 25%;
+    margin-right: 25%;
+    margin-top: 100px;
+    padding-top: 100px;
+    background-color: yellow;
+    color: #465EFF;
+}
+
+.loginSite a:hover{
+    color: #FFF;
+}
+
+input{
+    margin-bottom: 20px;
+    margin-top: 20px;
+    width: 500px;
+    height: 20px;
+    border-radius: 25px;
+    background-color: #CECE5C;
+    text-align: center;
+}
+
+button{
+    width: 200px;
+    cursor: pointer;
+    border-radius: 25px;
+}
+
+button:hover{
+    background-color: #465EFF;
+    border: none;
+    color: white;
+}
+
+.cadastroSite{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border: 1px solid black;
+    height: 1600px;
+    margin-left: 25%;
+    margin-right: 25%;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    padding-top: 100px;
+    background-color: yellow;
+    border-radius: 2%;
+    color: #465EFF;
+}
+
+.cadastroSite a:hover{
+    color: #FFF;
+}
